@@ -14,8 +14,9 @@ TextField {
     placeholderText: qsTr("Enter expression...")
     placeholderTextColor: Theme.textSecondary
     color: Theme.textPrimary
-    font: Theme.fontMono
+    font.family: "monospace"
     font.pixelSize: 20 * AppInfo.dp
+    font.weight: Font.Normal
     verticalAlignment: TextInput.AlignVCenter
     horizontalAlignment: Text.AlignRight
     leftPadding: 16 * AppInfo.dp
