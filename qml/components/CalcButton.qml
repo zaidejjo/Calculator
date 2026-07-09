@@ -15,7 +15,8 @@ Button {
     implicitWidth: 64 * AppInfo.dp
     implicitHeight: 56 * AppInfo.dp
 
-    font: Theme.fontMono
+    font.family: "monospace"
+    font.weight: Font.Normal
 
     // ── Background color logic ──────────────────────────────
     background: Rectangle {
@@ -34,7 +35,9 @@ Button {
     // ── Text color logic ────────────────────────────────────
     contentItem: Text {
         text: root.text
-        font: root.font
+        font.family: "monospace"
+        font.weight: Font.Normal
+        font.pixelSize: root.isFunction ? 14 * AppInfo.dp : 18 * AppInfo.dp
         color: {
             if (root.isEquals)  return "#0D1117";
             if (root.isClear || root.isDelete) return "#FFFFFF";
@@ -42,7 +45,6 @@ Button {
         }
         horizontalAlignment: Text.AlignHCenter
         verticalAlignment: Text.AlignVCenter
-        font.pixelSize: root.isFunction ? 14 * AppInfo.dp : 18 * AppInfo.dp
     }
 
     // ── Hover / press feedback ──────────────────────────────

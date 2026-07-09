@@ -29,8 +29,9 @@ Pane {
             id: errorLabel
             text: _vm ? _vm.errorMessage : ""
             color: Theme.error
-            font: Theme.fontMono
+            font.family: "monospace"
             font.pixelSize: 12 * AppInfo.dp
+            font.weight: Font.Normal
             visible: text.length > 0
             Layout.fillWidth: true
             horizontalAlignment: Text.AlignRight
@@ -46,8 +47,9 @@ Pane {
                 if (_vm && _vm.errorMessage.length > 0) return Theme.error;
                 return Theme.accent;
             }
-            font: Theme.fontDisplay
+            font.family: "sans-serif"
             font.pixelSize: 28 * AppInfo.dp
+            font.weight: Font.Bold
             Layout.fillWidth: true
             horizontalAlignment: Text.AlignRight
             elide: Text.ElideRight
