@@ -30,6 +30,7 @@ target_link_libraries(engine_lib PUBLIC Qt6::Core)
 # ── Database layer ────────────────────────────────────────
 add_library(database_lib STATIC
     src/database/src/DatabaseManager.cpp
+    src/database/include/database/DatabaseManager.h
 )
 target_include_directories(database_lib PUBLIC src/database/include)
 target_link_libraries(database_lib PUBLIC Qt6::Sql)
@@ -42,6 +43,7 @@ add_library(viewmodels_lib STATIC
     src/viewmodels/src/AppInfo.cpp
     src/viewmodels/include/viewmodels/AppInfo.h
     src/viewmodels/include/viewmodels/CalculatorViewModel.h
+    src/viewmodels/include/viewmodels/HistoryViewModel.h
 )
 target_include_directories(viewmodels_lib PUBLIC src/viewmodels/include)
 target_link_libraries(viewmodels_lib PUBLIC

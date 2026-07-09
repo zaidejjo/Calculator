@@ -1,4 +1,5 @@
 #include "viewmodels/CalculatorViewModel.h"
+#include "viewmodels/HistoryViewModel.h"
 
 #include "engine/Lexer.h"
 #include "engine/Parser.h"
@@ -13,6 +14,11 @@ namespace calculator::viewmodels {
 CalculatorViewModel::CalculatorViewModel(QObject* parent)
     : QObject(parent)
 {
+}
+
+void CalculatorViewModel::setHistoryViewModel(HistoryViewModel* history)
+{
+    m_history = history;
 }
 
 void CalculatorViewModel::setExpression(const QString& expr)
@@ -155,6 +161,11 @@ void CalculatorViewModel::evaluate()
         }
 
         setErrorMessage({});
+
+        // Record in history
+        if (m_history) {
+            m_history->addEntry(m_expression, m_result);
+        }
     } catch (const engine::LexerError& e) {
         setErrorMessage(QString::fromStdString(e.what()));
         setResult(QStringLiteral("Error"));

@@ -69,3 +69,20 @@ target_link_libraries(test_calculatorviewmodel PRIVATE
     Qt6::Test
 )
 add_test(NAME test_calculatorviewmodel COMMAND test_calculatorviewmodel)
+
+# ── Test: History ───────────────────────────────────────────────
+add_executable(test_history
+    test_history.cpp
+)
+target_include_directories(test_history PRIVATE
+    ${CMAKE_SOURCE_DIR}/src/engine/include
+    ${CMAKE_SOURCE_DIR}/src/database/include
+    ${CMAKE_SOURCE_DIR}/src/viewmodels/include
+)
+target_link_libraries(test_history PRIVATE
+    engine_lib
+    database_lib
+    viewmodels_lib
+    Qt6::Test
+)
+add_test(NAME test_history COMMAND test_history)

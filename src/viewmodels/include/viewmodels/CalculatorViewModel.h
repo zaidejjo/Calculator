@@ -5,6 +5,7 @@
 #include <QString>
 
 namespace calculator::viewmodels {
+class HistoryViewModel;
 
 /**
  * @brief ViewModel for the main calculator panel.
@@ -32,6 +33,9 @@ public:
     Q_INVOKABLE void backspace();
     Q_INVOKABLE void evaluate();
 
+    /// Set the HistoryViewModel to record successful evaluations.
+    Q_INVOKABLE void setHistoryViewModel(HistoryViewModel* history);
+
 signals:
     void expressionChanged();
     void resultChanged();
@@ -45,6 +49,7 @@ private:
     QString m_expression;
     QString m_result{QStringLiteral("0")};
     QString m_errorMessage;
+    HistoryViewModel* m_history = nullptr;
 };
 
 } // namespace calculator::viewmodels

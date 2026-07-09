@@ -14,7 +14,11 @@ ApplicationWindow {
     color: Theme.bgPrimary
 
     // ── ViewModel instances ─────────────────────────────────
-    readonly property var calcVM: CalculatorViewModel {}
+    readonly property var calcVM: CalculatorViewModel {
+        Component.onCompleted: {
+            calcVM.setHistoryViewModel(HistoryViewModel)
+        }
+    }
 
     // ── Main layout ─────────────────────────────────────────
     ColumnLayout {
@@ -47,7 +51,6 @@ ApplicationWindow {
                 text: qsTr("History")
                 font.pixelSize: 14 * AppInfo.dp
                 font.weight: Font.Medium
-                enabled: false  // Phase 2.6
             }
         }
 
@@ -74,15 +77,9 @@ ApplicationWindow {
                 }
             }
 
-            // HistoryPanel placeholder
-            Pane {
-                background: Rectangle { color: Theme.bgPrimary }
-                Label {
-                    anchors.centerIn: parent
-                    text: qsTr("History Panel — Coming Soon")
-                    color: Theme.textSecondary
-                    font.pixelSize: 16 * AppInfo.dp
-                }
+            HistoryPanel {
+                id: historyPanel
+                calcViewModel: calcViewModel
             }
         }
     }
