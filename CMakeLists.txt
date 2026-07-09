@@ -66,7 +66,7 @@ qt_add_qml_module(CalculatorApp
         qml/components/ResultDisplay.qml
         qml/components/FunctionColorPicker.qml
         qml/components/ComplexLabel.qml
-        qml/styles/Theme.qml
+        qml/Theme.qml
 )
 
 target_link_libraries(CalculatorApp PRIVATE
