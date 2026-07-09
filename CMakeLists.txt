@@ -72,6 +72,11 @@ qt_add_qml_module(CalculatorApp
         qml/Theme.qml
 )
 
+# ── Mark Theme.qml as a singleton (pragma Singleton) ──────
+set_source_files_properties(qml/Theme.qml PROPERTIES
+    QT_QML_SINGLETON_TYPE TRUE
+)
+
 target_link_libraries(CalculatorApp PRIVATE
     engine_lib database_lib viewmodels_lib
     Qt6::Quick Qt6::QuickControls2 Qt6::QuickLayouts

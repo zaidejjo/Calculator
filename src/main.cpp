@@ -12,11 +12,16 @@ int main(int argc, char *argv[])
 {
     QGuiApplication app(argc, argv);
 
+    // ── Register HistoryViewModel* as a known meta-type ─────────
+    // Required so QML can pass HistoryViewModel* as a parameter
+    // to CalculatorViewModel::setHistoryViewModel(HistoryViewModel*).
+    qRegisterMetaType<calculator::viewmodels::HistoryViewModel*>("HistoryViewModel*");
+
     // ── Register AppInfo singleton ──────────────────────────────
     auto* appInfo = calculator::viewmodels::AppInfo::instance();
     qmlRegisterSingletonInstance("Calculator", 1, 0, "AppInfo", appInfo);
 
-    // ── Create and register HistoryViewModel singleton ──────────
+    // ── Create and register HistoryViewModel singleton ──────────────
     auto* historyVM = new calculator::viewmodels::HistoryViewModel();
     historyVM->initializeDatabase();
     qmlRegisterSingletonInstance("Calculator", 1, 0, "HistoryViewModel", historyVM);
@@ -29,9 +34,18 @@ int main(int argc, char *argv[])
     qmlRegisterType<calculator::viewmodels::CalculatorViewModel>(
         "Calculator", 1, 0, "CalculatorViewModel");
 
+    // ── Set initial dp from primary screen before engine loads ──
+    // This ensures AppInfo.dp is correct from the very first frame,
+    // preventing layout from rendering at 1.0 scale momentarily.
+    if (auto* screen = QGuiApplication::primaryScreen()) {
+        qreal dp = screen->size().width() / 360.0;
+        appInfo->setDp(dp);
+    }
+
     QQmlApplicationEngine engine;
 
-    // ── Set dp after engine is ready (Screen singleton) ─────────
+    // ── Update dp when the first window is created (handles
+    //     multi-screen / dynamic screen changes) ─────────────────
     QObject::connect(&engine, &QQmlApplicationEngine::objectCreated,
                      &app, [&](QObject* obj, const QUrl&) {
         if (auto* window = qobject_cast<QQuickWindow*>(obj)) {
