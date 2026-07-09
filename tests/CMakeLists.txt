@@ -54,3 +54,18 @@ target_link_libraries(test_eval PRIVATE
     Qt6::Test
 )
 add_test(NAME test_eval COMMAND test_eval)
+
+# ── Test: CalculatorViewModel ────────────────────────────────────
+add_executable(test_calculatorviewmodel
+    test_calculatorviewmodel.cpp
+)
+target_include_directories(test_calculatorviewmodel PRIVATE
+    ${CMAKE_SOURCE_DIR}/src/engine/include
+    ${CMAKE_SOURCE_DIR}/src/viewmodels/include
+)
+target_link_libraries(test_calculatorviewmodel PRIVATE
+    engine_lib
+    viewmodels_lib
+    Qt6::Test
+)
+add_test(NAME test_calculatorviewmodel COMMAND test_calculatorviewmodel)

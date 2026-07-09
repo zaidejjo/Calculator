@@ -4,6 +4,7 @@
 #include <QQuickWindow>
 
 #include "viewmodels/AppInfo.h"
+#include "viewmodels/CalculatorViewModel.h"
 
 int main(int argc, char *argv[])
 {
@@ -12,6 +13,10 @@ int main(int argc, char *argv[])
     // ── Register AppInfo singleton ──────────────────────────────
     auto* appInfo = calculator::viewmodels::AppInfo::instance();
     qmlRegisterSingletonInstance("Calculator", 1, 0, "AppInfo", appInfo);
+
+    // ── Register CalculatorViewModel (creatable from QML) ───────
+    qmlRegisterType<calculator::viewmodels::CalculatorViewModel>(
+        "Calculator", 1, 0, "CalculatorViewModel");
 
     QQmlApplicationEngine engine;
 
