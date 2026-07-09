@@ -22,6 +22,7 @@ add_library(engine_lib STATIC
     src/engine/src/Lexer.cpp
     src/engine/src/Token.cpp
     src/engine/src/Parser.cpp
+    src/engine/src/ASTNode.cpp
 )
 target_include_directories(engine_lib PUBLIC src/engine/include)
 target_link_libraries(engine_lib PUBLIC Qt6::Core)

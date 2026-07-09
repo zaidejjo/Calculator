@@ -28,3 +28,16 @@ target_link_libraries(test_parser PRIVATE
     Qt6::Test
 )
 add_test(NAME test_parser COMMAND test_parser)
+
+# ── Test: AST ───────────────────────────────────────────────────
+add_executable(test_ast
+    test_ast.cpp
+)
+target_include_directories(test_ast PRIVATE
+    ${CMAKE_SOURCE_DIR}/src/engine/include
+)
+target_link_libraries(test_ast PRIVATE
+    engine_lib
+    Qt6::Test
+)
+add_test(NAME test_ast COMMAND test_ast)
