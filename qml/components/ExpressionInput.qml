@@ -15,20 +15,20 @@ TextField {
     placeholderTextColor: Theme.textSecondary
     color: Theme.textPrimary
     font.family: "monospace"
-    font.pixelSize: 20 * AppInfo.dp
+    font.pixelSize: 18 * AppInfo.dp
     font.weight: Font.Normal
     verticalAlignment: TextInput.AlignVCenter
     horizontalAlignment: Text.AlignRight
-    leftPadding: 16 * AppInfo.dp
-    rightPadding: 16 * AppInfo.dp
-    topPadding: 12 * AppInfo.dp
-    bottomPadding: 12 * AppInfo.dp
+    leftPadding: 14 * AppInfo.dp
+    rightPadding: 14 * AppInfo.dp
+    topPadding: 10 * AppInfo.dp
+    bottomPadding: 10 * AppInfo.dp
     selectByMouse: true
 
     background: Rectangle {
         color: Theme.bgPanel
         radius: Theme.borderRadius
-        border.color: root.activeFocus ? Theme.accent : Theme.border
+        border.color: root.activeFocus ? Theme.borderFocus : Theme.border
         border.width: root.activeFocus ? 2 : 1
     }
 

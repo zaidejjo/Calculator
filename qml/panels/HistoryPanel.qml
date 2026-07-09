@@ -9,7 +9,7 @@ Pane {
     property alias calcViewModel: root._vm
     property var _vm: null
 
-    padding: 12 * AppInfo.dp
+    padding: 10 * AppInfo.dp
 
     background: Rectangle {
         color: Theme.bgPrimary
@@ -17,7 +17,7 @@ Pane {
 
     ColumnLayout {
         anchors.fill: parent
-        spacing: 10 * AppInfo.dp
+        spacing: 8 * AppInfo.dp
 
         // ── Header ───────────────────────────────────────────
         RowLayout {

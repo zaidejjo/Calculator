@@ -20,6 +20,10 @@ ApplicationWindow {
         }
     }
 
+    // ── RTL mirroring ───────────────────────────────────────
+    LayoutMirroring.enabled: Qt.application.layoutDirection === Qt.RightToLeft
+    LayoutMirroring.childrenInherit: true
+
     // ── Main layout ─────────────────────────────────────────
     ColumnLayout {
         anchors.fill: parent
@@ -62,7 +66,7 @@ ApplicationWindow {
 
             CalculatorPanel {
                 id: calculatorPanel
-                calcViewModel: calcViewModel
+                calcViewModel: calcVM
             }
 
             GraphPanel {
@@ -71,7 +75,7 @@ ApplicationWindow {
 
             HistoryPanel {
                 id: historyPanel
-                calcViewModel: calcViewModel
+                calcViewModel: calcVM
             }
         }
     }

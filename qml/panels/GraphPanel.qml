@@ -20,9 +20,10 @@ Pane {
         // ── Sidebar: function list ────────────────────────────
         Pane {
             id: sidebar
-            Layout.preferredWidth: 200 * AppInfo.dp
+            Layout.preferredWidth: 180 * AppInfo.dp
+            Layout.minimumWidth: 140 * AppInfo.dp
             Layout.fillHeight: true
-            padding: 10 * AppInfo.dp
+            padding: 8 * AppInfo.dp
 
             background: Rectangle {
                 color: Theme.bgPanel
@@ -32,7 +33,7 @@ Pane {
 
             ColumnLayout {
                 anchors.fill: parent
-                spacing: 8 * AppInfo.dp
+                spacing: 6 * AppInfo.dp
 
                 // ── Header ────────────────────────────────────
                 Label {

@@ -9,7 +9,7 @@ Pane {
     property alias calcViewModel: root._vm
     property var _vm: null
 
-    implicitHeight: 72 * AppInfo.dp
+    implicitHeight: 64 * AppInfo.dp
     padding: 0
 
     background: Rectangle {
@@ -21,7 +21,7 @@ Pane {
 
     ColumnLayout {
         anchors.fill: parent
-        anchors.margins: 12 * AppInfo.dp
+        anchors.margins: 10 * AppInfo.dp
         spacing: 2
 
         // ── Error message (if any) ──────────────────────────

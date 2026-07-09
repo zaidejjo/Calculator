@@ -12,8 +12,10 @@ Button {
     property bool isClear: false
     property bool isDelete: false
 
-    implicitWidth: 64 * AppInfo.dp
-    implicitHeight: 56 * AppInfo.dp
+    Layout.fillWidth: true
+    Layout.fillHeight: true
+    Layout.minimumWidth: 48 * AppInfo.dp
+    Layout.minimumHeight: 44 * AppInfo.dp
 
     font.family: "monospace"
     font.weight: Font.Normal
@@ -23,13 +25,13 @@ Button {
         radius: Theme.borderRadius
         color: {
             if (root.isEquals)  return Theme.accent;
-            if (root.isClear)   return "#DA3633";
-            if (root.isDelete)  return "#DA3633";
-            if (root.isOperator || root.isFunction) return "#30363D";
-            return root.down ? Theme.bgActive : (root.hovered ? Theme.bgHover : Theme.bgButton);
+            if (root.isClear)   return Theme.btnClear;
+            if (root.isDelete)  return Theme.btnClear;
+            if (root.isOperator || root.isFunction) return Theme.btnOperator;
+            return root.down ? Theme.bgActive : (root.hovered ? Theme.bgHover : Theme.btnNumber);
         }
-        border.color: Theme.border
-        border.width: 1
+        border.color: root.activeFocus ? Theme.borderFocus : Theme.border
+        border.width: root.activeFocus ? 2 : 1
     }
 
     // ── Text color logic ────────────────────────────────────
@@ -37,11 +39,12 @@ Button {
         text: root.text
         font.family: "monospace"
         font.weight: Font.Normal
-        font.pixelSize: root.isFunction ? 14 * AppInfo.dp : 18 * AppInfo.dp
+        font.pixelSize: root.isFunction ? 13 * AppInfo.dp : 17 * AppInfo.dp
         color: {
-            if (root.isEquals)  return "#0D1117";
+            if (root.isEquals)  return Theme.btnTextEquals;
             if (root.isClear || root.isDelete) return "#FFFFFF";
-            return Theme.textPrimary;
+            if (root.isOperator) return Theme.btnTextOperator;
+            return Theme.btnTextNumber;
         }
         horizontalAlignment: Text.AlignHCenter
         verticalAlignment: Text.AlignVCenter

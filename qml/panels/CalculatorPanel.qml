@@ -9,7 +9,7 @@ Pane {
     property alias calcViewModel: root._vm
     property var _vm: null
 
-    padding: 12 * AppInfo.dp
+    padding: 10 * AppInfo.dp
 
     background: Rectangle {
         color: Theme.bgPrimary
@@ -17,17 +17,18 @@ Pane {
 
     ColumnLayout {
         anchors.fill: parent
-        spacing: 10 * AppInfo.dp
+        spacing: 8 * AppInfo.dp
 
         // ── Display area ────────────────────────────────────
         ColumnLayout {
             Layout.fillWidth: true
-            spacing: 6 * AppInfo.dp
+            spacing: 4 * AppInfo.dp
 
             ExpressionInput {
                 id: expressionInput
                 calcViewModel: _vm
                 Layout.fillWidth: true
+                Layout.preferredHeight: 44 * AppInfo.dp
                 text: _vm ? _vm.expression : ""
             }
 
@@ -51,8 +52,8 @@ Pane {
             Layout.fillWidth: true
             Layout.fillHeight: true
             columns: 5
-            rowSpacing: 8 * AppInfo.dp
-            columnSpacing: 8 * AppInfo.dp
+            rowSpacing: 6 * AppInfo.dp
+            columnSpacing: 6 * AppInfo.dp
 
             // ── Row 1: Trig / special functions ──────────────
             CalcButton {
