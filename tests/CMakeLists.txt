@@ -41,3 +41,16 @@ target_link_libraries(test_ast PRIVATE
     Qt6::Test
 )
 add_test(NAME test_ast COMMAND test_ast)
+
+# ── Test: Evaluation ────────────────────────────────────────────
+add_executable(test_eval
+    test_eval.cpp
+)
+target_include_directories(test_eval PRIVATE
+    ${CMAKE_SOURCE_DIR}/src/engine/include
+)
+target_link_libraries(test_eval PRIVATE
+    engine_lib
+    Qt6::Test
+)
+add_test(NAME test_eval COMMAND test_eval)

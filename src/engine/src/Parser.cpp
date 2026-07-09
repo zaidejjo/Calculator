@@ -186,8 +186,9 @@ std::vector<Token> Parser::parseToRPN() {
                 // Function call: push identifier onto opStack as marker
                 opStack.push_back(ident);
                 // Push LParen onto opStack (it will be popped by RParen handler)
-                opStack.push_back(advance());
-                prev = ident;
+                Token lparen = advance();
+                opStack.push_back(lparen);
+                prev = lparen;  // LParen so unary minus detection works
             } else {
                 // Variable: output directly
                 output.push_back(ident);
