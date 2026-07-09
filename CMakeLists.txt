@@ -44,6 +44,7 @@ add_library(viewmodels_lib STATIC
     src/viewmodels/include/viewmodels/AppInfo.h
     src/viewmodels/include/viewmodels/CalculatorViewModel.h
     src/viewmodels/include/viewmodels/HistoryViewModel.h
+    src/viewmodels/include/viewmodels/GraphViewModel.h
 )
 target_include_directories(viewmodels_lib PUBLIC src/viewmodels/include)
 target_link_libraries(viewmodels_lib PUBLIC

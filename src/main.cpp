@@ -6,6 +6,7 @@
 #include "viewmodels/AppInfo.h"
 #include "viewmodels/CalculatorViewModel.h"
 #include "viewmodels/HistoryViewModel.h"
+#include "viewmodels/GraphViewModel.h"
 
 int main(int argc, char *argv[])
 {
@@ -19,6 +20,10 @@ int main(int argc, char *argv[])
     auto* historyVM = new calculator::viewmodels::HistoryViewModel();
     historyVM->initializeDatabase();
     qmlRegisterSingletonInstance("Calculator", 1, 0, "HistoryViewModel", historyVM);
+
+    // ── Create and register GraphViewModel singleton ────────────
+    auto* graphVM = new calculator::viewmodels::GraphViewModel();
+    qmlRegisterSingletonInstance("Calculator", 1, 0, "GraphViewModel", graphVM);
 
     // ── Register CalculatorViewModel (creatable from QML) ───────
     qmlRegisterType<calculator::viewmodels::CalculatorViewModel>(
