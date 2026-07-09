@@ -15,3 +15,16 @@ target_link_libraries(test_lexer PRIVATE
     Qt6::Test
 )
 add_test(NAME test_lexer COMMAND test_lexer)
+
+# ── Test: Parser ───────────────────────────────────────────────
+add_executable(test_parser
+    test_parser.cpp
+)
+target_include_directories(test_parser PRIVATE
+    ${CMAKE_SOURCE_DIR}/src/engine/include
+)
+target_link_libraries(test_parser PRIVATE
+    engine_lib
+    Qt6::Test
+)
+add_test(NAME test_parser COMMAND test_parser)
