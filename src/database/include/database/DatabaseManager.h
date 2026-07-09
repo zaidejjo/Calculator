@@ -1,0 +1,6 @@
+#ifndef CALCULATOR_DATABASEMANAGER_H
+#define CALCULATOR_DATABASEMANAGER_H
+
+// Stub — will be implemented in Phase 5
+
+#endif // CALCULATOR_DATABASEMANAGER_H

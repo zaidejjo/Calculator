@@ -1,0 +1,17 @@
+# ── Test configuration ──────────────────────────────────────────
+find_package(Qt6 6.10 REQUIRED COMPONENTS Test)
+
+enable_testing()
+
+# ── Test: Lexer ────────────────────────────────────────────────
+add_executable(test_lexer
+    test_lexer.cpp
+)
+target_include_directories(test_lexer PRIVATE
+    ${CMAKE_SOURCE_DIR}/src/engine/include
+)
+target_link_libraries(test_lexer PRIVATE
+    engine_lib
+    Qt6::Test
+)
+add_test(NAME test_lexer COMMAND test_lexer)

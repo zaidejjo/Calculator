@@ -1,0 +1,6 @@
+#ifndef CALCULATOR_HISTORYVIEWMODEL_H
+#define CALCULATOR_HISTORYVIEWMODEL_H
+
+// Stub — will be implemented in Phase 2
+
+#endif // CALCULATOR_HISTORYVIEWMODEL_H

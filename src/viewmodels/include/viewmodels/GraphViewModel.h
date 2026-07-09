@@ -1,0 +1,6 @@
+#ifndef CALCULATOR_GRAPHVIEWMODEL_H
+#define CALCULATOR_GRAPHVIEWMODEL_H
+
+// Stub — will be implemented in Phase 2
+
+#endif // CALCULATOR_GRAPHVIEWMODEL_H
