@@ -280,6 +280,10 @@ Pane {
                 anchors.fill: parent
                 anchors.margins: 8 * AppInfo.dp
 
+                // ── Use native pan/zoom for smooth GPU-accelerated interaction ──
+                panStyle: GraphsView.PanStyle.Drag
+                zoomStyle: GraphsView.ZoomStyle.Pinch
+
                 axisX: ValueAxis {
                     id: axisX
                     min: GraphViewModel.xMin
@@ -288,10 +292,6 @@ Pane {
                     subTickCount: 4
                     labelDecimals: 1
                     titleText: "x"
-                    titleColor: Theme.textSecondary
-                    labelColor: Theme.textSecondary
-                    gridColor: "#1C2128"
-                    subGridColor: "#161B22"
                 }
 
                 axisY: ValueAxis {
@@ -302,17 +302,20 @@ Pane {
                     subTickCount: 4
                     labelDecimals: 1
                     titleText: "y"
-                    titleColor: Theme.textSecondary
-                    labelColor: Theme.textSecondary
-                    gridColor: "#1C2128"
-                    subGridColor: "#161B22"
                 }
 
                 theme: GraphsTheme {
                     colorScheme: GraphsTheme.ColorScheme.Dark
                     backgroundColor: Theme.bgPrimary
                     plotAreaBackgroundColor: Theme.bgPrimary
-                    gridColor: "#1C2128"
+                    gridVisible: true
+                    grid.mainColor: "#1C2128"
+                    grid.subColor: "#161B22"
+                    grid.mainWidth: 1.0
+                    grid.subWidth: 0.5
+                    axisX.labelTextColor: Theme.textSecondary
+                    axisY.labelTextColor: Theme.textSecondary
+                    labelTextColor: Theme.textSecondary
                 }
 
                 // ── Dynamic series from ViewModel data ─────────
@@ -324,7 +327,6 @@ Pane {
                         width: 2
                         pointDelegate: null
 
-                        // Create XYPoint children from the model data
                         Instantiator {
                             model: model.modelData
                             XYPoint {
@@ -337,23 +339,28 @@ Pane {
 
                 // ── Gesture handlers ────────────────────────────
 
-                // Pinch zoom (mobile)
+                // Pinch zoom (mobile) — track cumulative scale
                 PinchHandler {
                     id: pinchHandler
                     target: null
-                    onActiveChanged: {
-                        if (active) {
-                            var scale = pinchHandler.scale
-                            if (scale > 1.05) {
-                                GraphViewModel.zoomIn()
-                            } else if (scale < 0.95) {
-                                GraphViewModel.zoomOut()
-                            }
+                    property real cumulativeScale: 1.0
+                    onScaleChanged: function(delta) {
+                        cumulativeScale *= delta
+                        if (cumulativeScale > 1.05) {
+                            GraphViewModel.zoomIn()
+                            cumulativeScale = 1.0
+                        } else if (cumulativeScale < 0.95) {
+                            GraphViewModel.zoomOut()
+                            cumulativeScale = 1.0
                         }
+                    }
+                    onActiveChanged: {
+                        if (!active)
+                            cumulativeScale = 1.0
                     }
                 }
 
-                // Drag to pan
+                // Drag to pan — debounced via native panStyle above
                 DragHandler {
                     id: dragHandler
                     target: null
