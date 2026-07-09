@@ -56,7 +56,7 @@ qt_add_qml_module(CalculatorApp
     URI Calculator
     VERSION 1.0
     QML_FILES
-        qml/main.qml
+        qml/Main.qml
         qml/panels/CalculatorPanel.qml
         qml/panels/SolverPanel.qml
         qml/panels/GraphPanel.qml
