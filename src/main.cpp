@@ -1,10 +1,30 @@
 #include <QGuiApplication>
 #include <QQmlApplicationEngine>
+#include <QScreen>
+#include <QQuickWindow>
+
+#include "viewmodels/AppInfo.h"
 
 int main(int argc, char *argv[])
 {
     QGuiApplication app(argc, argv);
+
+    // ── Register AppInfo singleton ──────────────────────────────
+    auto* appInfo = calculator::viewmodels::AppInfo::instance();
+    qmlRegisterSingletonInstance("Calculator", 1, 0, "AppInfo", appInfo);
+
     QQmlApplicationEngine engine;
+
+    // ── Set dp after engine is ready (Screen singleton) ─────────
+    QObject::connect(&engine, &QQmlApplicationEngine::objectCreated,
+                     &app, [&](QObject* obj, const QUrl&) {
+        if (auto* window = qobject_cast<QQuickWindow*>(obj)) {
+            if (auto* screen = window->screen()) {
+                qreal dp = screen->size().width() / 360.0;
+                appInfo->setDp(dp);
+            }
+        }
+    });
 
     engine.loadFromModule("Calculator", "Main");
 

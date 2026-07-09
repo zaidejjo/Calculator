@@ -40,6 +40,7 @@ add_library(viewmodels_lib STATIC
     src/viewmodels/src/GraphViewModel.cpp
     src/viewmodels/src/HistoryViewModel.cpp
     src/viewmodels/src/AppInfo.cpp
+    src/viewmodels/include/viewmodels/AppInfo.h
 )
 target_include_directories(viewmodels_lib PUBLIC src/viewmodels/include)
 target_link_libraries(viewmodels_lib PUBLIC
