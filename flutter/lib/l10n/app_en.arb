@@ -1,0 +1,43 @@
+{
+  "@@locale": "en",
+  "appName": "CalculatorSuite",
+  "@appName": {
+    "description": "The application name shown in the title bar and app switcher"
+  },
+  "historyTitle": "History",
+  "@historyTitle": {
+    "description": "Title of the history panel"
+  },
+  "clearAll": "Clear All",
+  "@clearAll": {
+    "description": "Button label to clear all history entries"
+  },
+  "delete": "Delete",
+  "@delete": {
+    "description": "Accessibility label for deleting a single history entry"
+  },
+  "radians": "Rad",
+  "@radians": {
+    "description": "Angle mode label for radians"
+  },
+  "degrees": "Deg",
+  "@degrees": {
+    "description": "Angle mode label for degrees"
+  },
+  "resultEmpty": "0",
+  "@resultEmpty": {
+    "description": "Initial result display value when no expression has been evaluated"
+  },
+  "errorInvalidExpression": "Invalid expression",
+  "@errorInvalidExpression": {
+    "description": "Error message shown when the expression cannot be parsed"
+  },
+  "errorDomain": "Domain error",
+  "@errorDomain": {
+    "description": "Error message shown when a mathematical domain error occurs"
+  },
+  "loadingEllipsis": "…",
+  "@loadingEllipsis": {
+    "description": "Loading indicator text shown during evaluation"
+  }
+}

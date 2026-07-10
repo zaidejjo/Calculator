@@ -1,0 +1,43 @@
+{
+  "@@locale": "ar",
+  "appName": "آلة حاسبة",
+  "@appName": {
+    "description": "اسم التطبيق يظهر في شريط العنوان ومبدّل التطبيقات"
+  },
+  "historyTitle": "السجل",
+  "@historyTitle": {
+    "description": "عنوان لوحة السجل"
+  },
+  "clearAll": "مسح الكل",
+  "@clearAll": {
+    "description": "تسمية زر مسح جميع إدخالات السجل"
+  },
+  "delete": "حذف",
+  "@delete": {
+    "description": "تسمية إمكانية الوصول لحذف إدخال سجل واحد"
+  },
+  "radians": "راديان",
+  "@radians": {
+    "description": "تسمية وضع الزاوية للراديان"
+  },
+  "degrees": "درجات",
+  "@degrees": {
+    "description": "تسمية وضع الزاوية للدرجات"
+  },
+  "resultEmpty": "٠",
+  "@resultEmpty": {
+    "description": "قيمة عرض النتيجة الأولية عندما لا يتم تقييم أي تعبير"
+  },
+  "errorInvalidExpression": "تعبير غير صالح",
+  "@errorInvalidExpression": {
+    "description": "رسالة خطأ تظهر عندما لا يمكن تحليل التعبير"
+  },
+  "errorDomain": "خطأ في المجال",
+  "@errorDomain": {
+    "description": "رسالة خطأ تظهر عند حدوث خطأ في المجال الرياضي"
+  },
+  "loadingEllipsis": "…",
+  "@loadingEllipsis": {
+    "description": "نص مؤشر التحميل يظهر أثناء التقييم"
+  }
+}
