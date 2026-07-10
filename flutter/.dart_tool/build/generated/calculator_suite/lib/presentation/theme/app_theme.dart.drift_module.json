@@ -1,9 +1,0 @@
-{
-  "elements": {},
-  "imports": [
-    "package:flutter/cupertino.dart",
-    "package:flutter/material.dart",
-    "package:calculator_suite/presentation/theme/apple_colors.dart",
-    "package:calculator_suite/presentation/theme/apple_text_styles.dart"
-  ]
-}

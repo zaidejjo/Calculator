@@ -1,1 +1,0 @@
-{"valid_import":true,"imports":[{"uri":"package:drift/drift.dart","transitive":false},{"uri":"package:calculator_suite/domain/models/calculation.dart","transitive":false},{"uri":"package:calculator_suite/domain/repositories/history_repository.dart","transitive":false},{"uri":"package:calculator_suite/data/database/app_database.dart","transitive":false}],"elements":[]}

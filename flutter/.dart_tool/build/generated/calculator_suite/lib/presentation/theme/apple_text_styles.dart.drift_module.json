@@ -1,7 +1,0 @@
-{
-  "elements": {},
-  "imports": [
-    "package:flutter/painting.dart",
-    "package:calculator_suite/presentation/theme/apple_colors.dart"
-  ]
-}

@@ -1,9 +1,0 @@
-{
-  "elements": {},
-  "imports": [
-    "package:test/test.dart",
-    "package:calculator_suite/data/database/app_database.dart",
-    "package:calculator_suite/data/repositories/history_repository_impl.dart",
-    "package:calculator_suite/domain/models/calculation.dart"
-  ]
-}

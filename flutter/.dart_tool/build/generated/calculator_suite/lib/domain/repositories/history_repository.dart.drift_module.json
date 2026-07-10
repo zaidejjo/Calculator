@@ -1,6 +1,0 @@
-{
-  "elements": {},
-  "imports": [
-    "package:calculator_suite/domain/models/calculation.dart"
-  ]
-}

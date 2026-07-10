@@ -1,7 +1,0 @@
-{
-  "elements": {},
-  "imports": [
-    "package:calculator_suite/core/errors/exceptions.dart",
-    "package:calculator_suite/domain/engine/token.dart"
-  ]
-}
