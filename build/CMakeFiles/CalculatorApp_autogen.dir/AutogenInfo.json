@@ -1642,20 +1642,42 @@
 		"/usr/lib/cmake/Qt6Sql/Qt6SqlVersionlessAliasTargets.cmake",
 		"/usr/share/cmake/Modules/GNUInstallDirs.cmake",
 		"/usr/lib/cmake/Qt6Core/Qt6CoreConfigureFileTemplate.in",
-		"/usr/lib/cmake/Qt6Core/Qt6CoreResourceInit.in.cpp",
-		"/usr/lib/cmake/Qt6Qml/Qt6QmlPluginTemplate.cpp.in",
 		"/usr/lib/cmake/Qt6Qml/Qt6QmlModuleDirMappingTemplate.qrc.in",
 		"/usr/lib/cmake/Qt6Core/Qt6CoreConfigureFileTemplate.in",
-		"/usr/lib/cmake/Qt6Core/Qt6CoreResourceInit.in.cpp",
 		"/home/zaid/Projects/Apps/Calculator/build/.qt/qml_imports/CalculatorApp_conf.cmake",
-		"/usr/lib/cmake/Qt6Qml/Qt6qmldirTemplate.cmake.in",
-		"/home/zaid/Projects/Apps/Calculator/build/viewmodels_libplugin_CalculatorPlugin_in.cpp"
+		"/usr/lib/cmake/Qt6Qml/Qt6qmldirTemplate.cmake.in"
 	],
 	"CMAKE_SOURCE_DIR" : "/home/zaid/Projects/Apps/Calculator",
 	"CROSS_CONFIG" : false,
 	"DEP_FILE" : "/home/zaid/Projects/Apps/Calculator/build/CalculatorApp_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "CalculatorApp_autogen/timestamp",
-	"HEADERS" : [],
+	"HEADERS" : 
+	[
+		[
+			"/home/zaid/Projects/Apps/Calculator/src/viewmodels/include/viewmodels/AppInfo.h",
+			"MU",
+			"6AHI4MGXVB/moc_AppInfo.cpp",
+			null
+		],
+		[
+			"/home/zaid/Projects/Apps/Calculator/src/viewmodels/include/viewmodels/CalculatorViewModel.h",
+			"MU",
+			"6AHI4MGXVB/moc_CalculatorViewModel.cpp",
+			null
+		],
+		[
+			"/home/zaid/Projects/Apps/Calculator/src/viewmodels/include/viewmodels/GraphViewModel.h",
+			"MU",
+			"6AHI4MGXVB/moc_GraphViewModel.cpp",
+			null
+		],
+		[
+			"/home/zaid/Projects/Apps/Calculator/src/viewmodels/include/viewmodels/HistoryViewModel.h",
+			"MU",
+			"6AHI4MGXVB/moc_HistoryViewModel.cpp",
+			null
+		]
+	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
 	"INCLUDE_DIR" : "/home/zaid/Projects/Apps/Calculator/build/CalculatorApp_autogen/include",
 	"MOC_COMPILATION_FILE" : "/home/zaid/Projects/Apps/Calculator/build/CalculatorApp_autogen/mocs_compilation.cpp",
@@ -1669,7 +1691,6 @@
 		"QT_NO_DEBUG",
 		"QT_OPENGL_LIB",
 		"QT_QMLINTEGRATION_LIB",
-		"QT_QML_CORE_IMAGE_LIB",
 		"QT_QML_LIB",
 		"QT_QUICK3DRUNTIMERENDER_LIB",
 		"QT_QUICK3DUTILS_LIB",
@@ -1691,16 +1712,16 @@
 	[
 		"/home/zaid/Projects/Apps/Calculator/src/viewmodels/include",
 		"/home/zaid/Projects/Apps/Calculator/src/viewmodels/include/viewmodels",
-		"/home/zaid/Projects/Apps/Calculator/build",
+		"/home/zaid/Projects/Apps/Calculator",
 		"/home/zaid/Projects/Apps/Calculator/src/engine/include",
 		"/home/zaid/Projects/Apps/Calculator/src/database/include",
-		"/usr/include/qt6/QtCore",
-		"/usr/include/qt6",
-		"/usr/lib/qt6/mkspecs/linux-g++",
-		"/usr/include/qt6/QtSql",
 		"/usr/include/qt6/QtQml",
+		"/usr/include/qt6",
+		"/usr/include/qt6/QtCore",
+		"/usr/lib/qt6/mkspecs/linux-g++",
 		"/usr/include/qt6/QtQmlIntegration",
 		"/usr/include/qt6/QtNetwork",
+		"/usr/include/qt6/QtSql",
 		"/usr/include/qt6/QtQuick",
 		"/usr/include/qt6/QtGui",
 		"/usr/include/qt6/QtOpenGL",
@@ -1728,7 +1749,7 @@
 		"Q_GADGET_EXPORT",
 		"Q_ENUM_NS"
 	],
-	"MOC_OPTIONS" : [],
+	"MOC_OPTIONS" : [ "--output-json" ],
 	"MOC_PATH_PREFIX" : false,
 	"MOC_PREDEFS_CMD" : 
 	[
@@ -1743,28 +1764,23 @@
 	"MOC_RELAXED_MODE" : false,
 	"MOC_SKIP" : 
 	[
+		"/home/zaid/Projects/Apps/Calculator/build/.qt/rcc/qrc_CalculatorApp_raw_qml_0.cpp",
 		"/home/zaid/Projects/Apps/Calculator/build/.qt/rcc/qrc_qmake_Calculator.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.qt/rcc/qrc_qmake_Calculator_init.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.qt/rcc/qrc_viewmodels_lib_raw_qml_0.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.qt/rcc/qrc_viewmodels_lib_raw_qml_0_init.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/Main_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/Theme_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/components/CalcButton_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/components/ComplexLabel_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/components/ExpressionInput_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/components/FunctionColorPicker_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/components/ResultDisplay_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/panels/CalculatorPanel_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/panels/GraphPanel_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/panels/HistoryPanel_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/panels/SolverPanel_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qmlcache_loader.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/Main_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/Theme_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/components/CalcButton_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/components/ComplexLabel_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/components/ExpressionInput_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/components/FunctionColorPicker_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/components/ResultDisplay_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/panels/CalculatorPanel_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/panels/GraphPanel_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/panels/HistoryPanel_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/panels/SolverPanel_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qmlcache_loader.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/calculatorapp_qmltyperegistrations.cpp",
 		"/home/zaid/Projects/Apps/Calculator/build/database_lib_autogen/mocs_compilation.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/engine_lib_autogen/mocs_compilation.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/viewmodels_lib_autogen/mocs_compilation.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/viewmodels_lib_qmltyperegistrations.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/viewmodels_libplugin_autogen/mocs_compilation.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/viewmodels_libplugin_init_autogen/mocs_compilation.cpp"
+		"/home/zaid/Projects/Apps/Calculator/build/engine_lib_autogen/mocs_compilation.cpp"
 	],
 	"MULTI_CONFIG" : false,
 	"PARALLEL" : 2,
@@ -1776,34 +1792,49 @@
 	"SETTINGS_FILE" : "/home/zaid/Projects/Apps/Calculator/build/CMakeFiles/CalculatorApp_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
-		[ "/home/zaid/Projects/Apps/Calculator/src/main.cpp", "MU", null ]
+		[ "/home/zaid/Projects/Apps/Calculator/src/main.cpp", "MU", null ],
+		[
+			"/home/zaid/Projects/Apps/Calculator/src/viewmodels/src/AppInfo.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/zaid/Projects/Apps/Calculator/src/viewmodels/src/CalculatorViewModel.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/zaid/Projects/Apps/Calculator/src/viewmodels/src/GraphViewModel.cpp",
+			"MU",
+			null
+		],
+		[
+			"/home/zaid/Projects/Apps/Calculator/src/viewmodels/src/HistoryViewModel.cpp",
+			"MU",
+			null
+		]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],
 	"UIC_SKIP" : 
 	[
+		"/home/zaid/Projects/Apps/Calculator/build/.qt/rcc/qrc_CalculatorApp_raw_qml_0.cpp",
 		"/home/zaid/Projects/Apps/Calculator/build/.qt/rcc/qrc_qmake_Calculator.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.qt/rcc/qrc_qmake_Calculator_init.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.qt/rcc/qrc_viewmodels_lib_raw_qml_0.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.qt/rcc/qrc_viewmodels_lib_raw_qml_0_init.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/Main_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/Theme_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/components/CalcButton_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/components/ComplexLabel_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/components/ExpressionInput_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/components/FunctionColorPicker_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/components/ResultDisplay_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/panels/CalculatorPanel_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/panels/GraphPanel_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/panels/HistoryPanel_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qml/panels/SolverPanel_qml.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/viewmodels_lib_qmlcache_loader.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/Main_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/Theme_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/components/CalcButton_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/components/ComplexLabel_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/components/ExpressionInput_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/components/FunctionColorPicker_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/components/ResultDisplay_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/panels/CalculatorPanel_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/panels/GraphPanel_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/panels/HistoryPanel_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qml/panels/SolverPanel_qml.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/.rcc/qmlcache/CalculatorApp_qmlcache_loader.cpp",
+		"/home/zaid/Projects/Apps/Calculator/build/calculatorapp_qmltyperegistrations.cpp",
 		"/home/zaid/Projects/Apps/Calculator/build/database_lib_autogen/mocs_compilation.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/engine_lib_autogen/mocs_compilation.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/viewmodels_lib_autogen/mocs_compilation.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/viewmodels_lib_qmltyperegistrations.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/viewmodels_libplugin_autogen/mocs_compilation.cpp",
-		"/home/zaid/Projects/Apps/Calculator/build/viewmodels_libplugin_init_autogen/mocs_compilation.cpp"
+		"/home/zaid/Projects/Apps/Calculator/build/engine_lib_autogen/mocs_compilation.cpp"
 	],
 	"UIC_UI_FILES" : [],
 	"USE_BETTER_GRAPH" : true,

@@ -36,26 +36,28 @@ add_library(database_lib STATIC
 target_include_directories(database_lib PUBLIC src/database/include)
 target_link_libraries(database_lib PUBLIC Qt6::Sql)
 
-# ── ViewModel layer (NOW THE PRIMARY QML MODULE) ──────────
-add_library(viewmodels_lib STATIC)
-target_include_directories(viewmodels_lib PUBLIC 
+# ── Main executable and QML Module ───────────────────────────────────────
+qt_add_executable(CalculatorApp
+    src/main.cpp
+    src/viewmodels/src/CalculatorViewModel.cpp
+    src/viewmodels/include/viewmodels/CalculatorViewModel.h
+    src/viewmodels/src/GraphViewModel.cpp
+    src/viewmodels/include/viewmodels/GraphViewModel.h
+    src/viewmodels/src/HistoryViewModel.cpp
+    src/viewmodels/include/viewmodels/HistoryViewModel.h
+    src/viewmodels/src/AppInfo.cpp
+    src/viewmodels/include/viewmodels/AppInfo.h
+)
+
+target_include_directories(CalculatorApp PUBLIC 
     src/viewmodels/include 
     src/viewmodels/include/viewmodels
 )
 
-qt_add_qml_module(viewmodels_lib
+qt_add_qml_module(CalculatorApp
     URI Calculator
     VERSION 1.0
     RESOURCE_PREFIX "/qt/qml"
-    SOURCES
-        src/viewmodels/src/CalculatorViewModel.cpp
-        src/viewmodels/include/viewmodels/CalculatorViewModel.h
-        src/viewmodels/src/GraphViewModel.cpp
-        src/viewmodels/include/viewmodels/GraphViewModel.h
-        src/viewmodels/src/HistoryViewModel.cpp
-        src/viewmodels/include/viewmodels/HistoryViewModel.h
-        src/viewmodels/src/AppInfo.cpp
-        src/viewmodels/include/viewmodels/AppInfo.h
     QML_FILES
         qml/Main.qml
         qml/Theme.qml
@@ -70,32 +72,11 @@ qt_add_qml_module(viewmodels_lib
         qml/components/ComplexLabel.qml
 )
 
-# Crucial fix for the warning: force the output directory to align with the URI path
-set_target_properties(viewmodels_lib PROPERTIES 
-    QT_QML_OUTPUT_DIRECTORY "${CMAKE_BINARY_DIR}/Calculator"
-)
-set_target_properties(viewmodels_lib PROPERTIES QT_QML_MODULE_EXPORT_BACKING_FROM_DEPENDENCIES ON)
-
-
-target_link_libraries(viewmodels_lib PUBLIC
+target_link_libraries(CalculatorApp PRIVATE
     engine_lib 
     database_lib 
     Qt6::Core 
     Qt6::Qml
-    Qt6::Quick
-)
-
-target_compile_definitions(viewmodels_lib PUBLIC QT_QML_CORE_IMAGE_LIB)
-target_include_directories(viewmodels_lib PUBLIC "${CMAKE_CURRENT_BINARY_DIR}")
-
-# ── Main executable ───────────────────────────────────────
-qt_add_executable(CalculatorApp
-    src/main.cpp
-)
-
-# نربط التطبيق بالمكتبة التي أصبحت موديول QML الآن
-target_link_libraries(CalculatorApp PRIVATE
-    viewmodels_lib
     Qt6::Quick 
     Qt6::QuickControls2 
     Qt6::QuickLayouts
