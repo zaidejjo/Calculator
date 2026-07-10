@@ -1,4 +1,6 @@
 #include "viewmodels/GraphViewModel.h"
+#include <QAbstractListModel>
+#include <QAbstractItemModel>
 
 #include "engine/Lexer.h"
 #include "engine/Parser.h"

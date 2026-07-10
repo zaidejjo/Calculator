@@ -1,11 +1,15 @@
 #ifndef CALCULATOR_CALCULATORVIEWMODEL_H
 #define CALCULATOR_CALCULATORVIEWMODEL_H
-
+ 
+#include <QAbstractItemModel>
+#include <QAbstractListModel>
+#include <QtQml/qqmlregistration.h>
 #include <QObject>
 #include <QString>
+#include <QtQml/QQmlEngine>
+#include "viewmodels/HistoryViewModel.h"
 
 namespace calculator::viewmodels {
-class HistoryViewModel;
 
 /**
  * @brief ViewModel for the main calculator panel.
@@ -17,6 +21,7 @@ class HistoryViewModel;
 class CalculatorViewModel : public QObject
 {
     Q_OBJECT
+    QML_ELEMENT
     Q_PROPERTY(QString expression READ expression NOTIFY expressionChanged)
     Q_PROPERTY(QString result READ result NOTIFY resultChanged)
     Q_PROPERTY(QString errorMessage READ errorMessage NOTIFY errorMessageChanged)

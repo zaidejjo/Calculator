@@ -1,0 +1,3 @@
+[<SLASH>home<SLASH>zaid<SLASH>Projects<SLASH>Apps<SLASH>Calculator]
+importPaths="/home/zaid/Projects/Apps/Calculator/build:/usr/lib/qt6/qml"
+resourceFiles="/home/zaid/Projects/Apps/Calculator/build/.qt/rcc/qmake_Calculator.qrc:/home/zaid/Projects/Apps/Calculator/build/.qt/rcc/viewmodels_lib_raw_qml_0.qrc"

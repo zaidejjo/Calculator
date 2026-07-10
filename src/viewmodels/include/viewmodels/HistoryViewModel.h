@@ -1,10 +1,13 @@
 #ifndef CALCULATOR_HISTORYVIEWMODEL_H
 #define CALCULATOR_HISTORYVIEWMODEL_H
-
+ 
+#include <QAbstractItemModel>
 #include <QAbstractListModel>
+#include <QtQml/qqmlregistration.h>
 #include <QDateTime>
 #include <QString>
 #include <QVector>
+#include <QtQml/QQmlEngine>
 
 #include "database/DatabaseManager.h"
 
@@ -23,6 +26,10 @@ namespace calculator::viewmodels {
 class HistoryViewModel : public QAbstractListModel
 {
     Q_OBJECT
+    QML_ELEMENT
+    QML_SINGLETON
+
+public:
 
 public:
     enum Roles {

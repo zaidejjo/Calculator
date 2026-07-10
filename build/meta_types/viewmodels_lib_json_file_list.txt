@@ -1,0 +1,4 @@
+/home/zaid/Projects/Apps/Calculator/build/viewmodels_lib_autogen/include/../6AHI4MGXVB/moc_AppInfo.cpp.json
+/home/zaid/Projects/Apps/Calculator/build/viewmodels_lib_autogen/include/../6AHI4MGXVB/moc_CalculatorViewModel.cpp.json
+/home/zaid/Projects/Apps/Calculator/build/viewmodels_lib_autogen/include/../6AHI4MGXVB/moc_GraphViewModel.cpp.json
+/home/zaid/Projects/Apps/Calculator/build/viewmodels_lib_autogen/include/../6AHI4MGXVB/moc_HistoryViewModel.cpp.json

@@ -1,0 +1,16 @@
+<RCC>
+  <qresource prefix="/qt/qml/Calculator/">
+    <file alias="qml/Main.qml">/home/zaid/Projects/Apps/Calculator/qml/Main.qml</file>
+    <file alias="qml/Theme.qml">/home/zaid/Projects/Apps/Calculator/qml/Theme.qml</file>
+    <file alias="qml/panels/CalculatorPanel.qml">/home/zaid/Projects/Apps/Calculator/qml/panels/CalculatorPanel.qml</file>
+    <file alias="qml/panels/SolverPanel.qml">/home/zaid/Projects/Apps/Calculator/qml/panels/SolverPanel.qml</file>
+    <file alias="qml/panels/GraphPanel.qml">/home/zaid/Projects/Apps/Calculator/qml/panels/GraphPanel.qml</file>
+    <file alias="qml/panels/HistoryPanel.qml">/home/zaid/Projects/Apps/Calculator/qml/panels/HistoryPanel.qml</file>
+    <file alias="qml/components/CalcButton.qml">/home/zaid/Projects/Apps/Calculator/qml/components/CalcButton.qml</file>
+    <file alias="qml/components/ExpressionInput.qml">/home/zaid/Projects/Apps/Calculator/qml/components/ExpressionInput.qml</file>
+    <file alias="qml/components/ResultDisplay.qml">/home/zaid/Projects/Apps/Calculator/qml/components/ResultDisplay.qml</file>
+    <file alias="qml/components/FunctionColorPicker.qml">/home/zaid/Projects/Apps/Calculator/qml/components/FunctionColorPicker.qml</file>
+    <file alias="qml/components/ComplexLabel.qml">/home/zaid/Projects/Apps/Calculator/qml/components/ComplexLabel.qml</file>
+  </qresource>
+</RCC>
+

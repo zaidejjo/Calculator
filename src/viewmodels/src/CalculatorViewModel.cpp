@@ -1,4 +1,6 @@
 #include "viewmodels/CalculatorViewModel.h"
+#include <QAbstractListModel>
+#include <QAbstractItemModel>
 #include "viewmodels/HistoryViewModel.h"
 
 #include "engine/Lexer.h"

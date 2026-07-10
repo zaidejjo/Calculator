@@ -1,4 +1,6 @@
 #include "viewmodels/HistoryViewModel.h"
+#include <QAbstractListModel>
+#include <QAbstractItemModel>
 #include "database/DatabaseManager.h"
 
 #include <QDebug>
@@ -8,6 +10,7 @@ namespace calculator::viewmodels {
 HistoryViewModel::HistoryViewModel(QObject* parent)
     : QAbstractListModel(parent)
 {
+    initializeDatabase();
 }
 
 void HistoryViewModel::initializeDatabase(const QString& dbPath)

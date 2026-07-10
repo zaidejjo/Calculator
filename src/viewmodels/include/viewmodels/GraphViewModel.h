@@ -1,12 +1,16 @@
 #ifndef CALCULATOR_GRAPHVIEWMODEL_H
 #define CALCULATOR_GRAPHVIEWMODEL_H
-
+ 
+#include <QAbstractItemModel>
+#include <QAbstractListModel>
+#include <QtQml/qqmlregistration.h>
 #include <QObject>
 #include <QString>
 #include <QVector>
 #include <QVariantList>
 #include <QColor>
 #include <memory>
+#include <QtQml/QQmlEngine>
 
 namespace calculator::engine {
 class ASTNode;
@@ -33,6 +37,8 @@ struct GraphFunction {
 class GraphViewModel : public QObject
 {
     Q_OBJECT
+    QML_ELEMENT
+    QML_SINGLETON
     Q_PROPERTY(QVariantList functions READ functionsV NOTIFY functionsChanged)
     Q_PROPERTY(QVariantList sampledData READ sampledData NOTIFY sampledDataChanged)
     Q_PROPERTY(qreal xMin READ xMin WRITE setXMin NOTIFY viewportChanged)

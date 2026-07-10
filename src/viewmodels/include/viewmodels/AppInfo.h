@@ -3,6 +3,7 @@
 
 #include <QObject>
 #include <QString>
+#include <QtQml/qqmlregistration.h>
 
 namespace calculator::viewmodels {
 
@@ -20,6 +21,8 @@ namespace calculator::viewmodels {
 class AppInfo : public QObject
 {
     Q_OBJECT
+    QML_ELEMENT
+    QML_SINGLETON
     Q_PROPERTY(bool isMobile READ isMobile CONSTANT)
     Q_PROPERTY(qreal dp READ dp NOTIFY dpChanged)
     Q_PROPERTY(QString platform READ platform CONSTANT)
