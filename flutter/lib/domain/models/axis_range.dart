@@ -1,3 +1,5 @@
+import 'dart:math' show log;
+
 /// Represents the visible axis range for a 2D graph.
 ///
 /// This is a pure-data value object that crosses BLoC boundaries
@@ -138,7 +140,7 @@ class AxisRange {
 
   static double _magnitude(double x) {
     if (x == 0) return 1;
-    return _pow10((x.abs().log10()).floor());
+    return _pow10((log(x.abs()) / log(10)).floor());
   }
 
   static double _pow10(int exp) {
