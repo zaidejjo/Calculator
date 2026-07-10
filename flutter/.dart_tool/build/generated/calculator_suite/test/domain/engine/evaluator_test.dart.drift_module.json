@@ -1,0 +1,14 @@
+{
+  "elements": {},
+  "imports": [
+    "package:test/test.dart",
+    "package:calculator_suite/core/errors/exceptions.dart",
+    "package:calculator_suite/domain/engine/ast_node.dart",
+    "package:calculator_suite/domain/engine/evaluation_context.dart",
+    "package:calculator_suite/domain/engine/evaluator.dart",
+    "package:calculator_suite/domain/engine/function_registry.dart",
+    "package:calculator_suite/domain/engine/lexer.dart",
+    "package:calculator_suite/domain/engine/parser.dart",
+    "package:calculator_suite/domain/models/complex_result.dart"
+  ]
+}

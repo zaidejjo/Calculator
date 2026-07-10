@@ -1,0 +1,13 @@
+targets:
+  $default:
+    builders:
+      drift_dev:
+        options:
+          sqlite_modules:
+            - json1
+            - fts5
+          use_data_class_name_for_companions: true
+      freezed:
+        options:
+          union_key: type
+          union_value_case: snake

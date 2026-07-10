@@ -1,0 +1,9 @@
+{
+  "elements": {},
+  "imports": [
+    "package:drift/drift.dart",
+    "package:calculator_suite/domain/models/calculation.dart",
+    "package:calculator_suite/domain/repositories/history_repository.dart",
+    "package:calculator_suite/data/database/app_database.dart"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "elements": {},
+  "imports": [
+    "package:calculator_suite/domain/models/complex_result.dart",
+    "package:calculator_suite/domain/models/calculation.dart",
+    "package:calculator_suite/domain/engine/ast_node.dart",
+    "package:calculator_suite/domain/engine/evaluation_context.dart",
+    "package:calculator_suite/domain/engine/function_registry.dart"
+  ]
+}

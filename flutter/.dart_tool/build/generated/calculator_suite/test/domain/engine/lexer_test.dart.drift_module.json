@@ -1,0 +1,9 @@
+{
+  "elements": {},
+  "imports": [
+    "package:test/test.dart",
+    "package:calculator_suite/domain/engine/token.dart",
+    "package:calculator_suite/domain/engine/lexer.dart",
+    "package:calculator_suite/core/errors/exceptions.dart"
+  ]
+}

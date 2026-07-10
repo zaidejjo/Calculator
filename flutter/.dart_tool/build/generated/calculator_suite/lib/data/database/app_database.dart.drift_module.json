@@ -1,0 +1,155 @@
+{
+  "elements": {
+    "AppDatabase": {
+      "id": {
+        "library_uri": "package:calculator_suite/data/database/app_database.dart",
+        "name": "AppDatabase"
+      },
+      "declaration": {
+        "source_uri": "package:calculator_suite/data/database/app_database.dart",
+        "offset": 2258,
+        "name": "AppDatabase"
+      },
+      "references": [
+        {
+          "library_uri": "package:calculator_suite/data/database/app_database.dart",
+          "name": "calculations"
+        }
+      ],
+      "type": "database",
+      "tables": [
+        {
+          "library_uri": "package:calculator_suite/data/database/app_database.dart",
+          "name": "calculations"
+        }
+      ],
+      "views": [],
+      "includes": [],
+      "queries": [],
+      "schema_version": 1,
+      "daos": [],
+      "has_constructor_arg": true
+    },
+    "calculations": {
+      "id": {
+        "library_uri": "package:calculator_suite/data/database/app_database.dart",
+        "name": "calculations"
+      },
+      "declaration": {
+        "source_uri": "package:calculator_suite/data/database/app_database.dart",
+        "offset": 512,
+        "name": "Calculations"
+      },
+      "references": [],
+      "type": "table",
+      "columns": [
+        {
+          "sqlType": {
+            "builtin": "int"
+          },
+          "nullable": false,
+          "nameInSql": "id",
+          "nameInDart": "id",
+          "declaration": {
+            "source_uri": "package:calculator_suite/data/database/app_database.dart",
+            "offset": 614,
+            "name": "id"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": "/// Surrogate primary key, auto-incremented by SQLite.",
+          "constraints": [
+            {
+              "type": "primary",
+              "is_auto_increment": true
+            }
+          ],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "expression",
+          "nameInDart": "expression",
+          "declaration": {
+            "source_uri": "package:calculator_suite/data/database/app_database.dart",
+            "offset": 741,
+            "name": "expression"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": "/// The raw expression string entered by the user (e.g. `\"2 + 3 * 4\"`).",
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "string"
+          },
+          "nullable": false,
+          "nameInSql": "result",
+          "nameInDart": "result",
+          "declaration": {
+            "source_uri": "package:calculator_suite/data/database/app_database.dart",
+            "offset": 832,
+            "name": "result"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": "/// The formatted result string (e.g. `\"14\"`).",
+          "constraints": [],
+          "customConstraints": null
+        },
+        {
+          "sqlType": {
+            "builtin": "dateTime"
+          },
+          "nullable": false,
+          "nameInSql": "timestamp",
+          "nameInDart": "timestamp",
+          "declaration": {
+            "source_uri": "package:calculator_suite/data/database/app_database.dart",
+            "offset": 996,
+            "name": "timestamp"
+          },
+          "typeConverter": null,
+          "clientDefaultCode": null,
+          "defaultArgument": null,
+          "overriddenJsonName": null,
+          "referenceName": null,
+          "documentationComment": "/// The timestamp when this calculation was performed.\n/// Drift stores [DateTime] as an integer (Unix ms) in SQLite.",
+          "constraints": [],
+          "customConstraints": null
+        }
+      ],
+      "existing_data_class": null,
+      "table_constraints": [],
+      "custom_parent_class": null,
+      "interfaces_for_row_class": [],
+      "fixed_entity_info_name": null,
+      "base_dart_name": "Calculations",
+      "row_class_name": "CalculationEntity",
+      "companion_class_name": null,
+      "without_rowid": false,
+      "strict": false,
+      "write_default_constraints": true,
+      "custom_constraints": [],
+      "attached_indices": []
+    }
+  },
+  "imports": [
+    "package:drift/drift.dart",
+    "package:drift/native.dart"
+  ]
+}

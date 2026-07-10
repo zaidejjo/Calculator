@@ -1,0 +1,8 @@
+{
+  "elements": {},
+  "imports": [
+    "package:calculator_suite/domain/models/complex_result.dart",
+    "package:calculator_suite/domain/models/calculation.dart",
+    "package:calculator_suite/domain/engine/math_safety_guard.dart"
+  ]
+}
