@@ -1,6 +1,0 @@
-set(__QT_DEPLOY_TARGET_engine_lib_FILE /home/zaid/Projects/Apps/Calculator/build/libengine_lib.a)
-set(__QT_DEPLOY_TARGET_engine_lib_TYPE STATIC_LIBRARY)
-set(__QT_DEPLOY_TARGET_database_lib_FILE /home/zaid/Projects/Apps/Calculator/build/libdatabase_lib.a)
-set(__QT_DEPLOY_TARGET_database_lib_TYPE STATIC_LIBRARY)
-set(__QT_DEPLOY_TARGET_CalculatorApp_FILE /home/zaid/Projects/Apps/Calculator/build/CalculatorApp)
-set(__QT_DEPLOY_TARGET_CalculatorApp_TYPE EXECUTABLE)

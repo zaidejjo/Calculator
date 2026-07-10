@@ -1,6 +1,0 @@
-<RCC>
-  <qresource prefix="/qt/qml/Calculator">
-    <file alias="qmldir">/home/zaid/Projects/Apps/Calculator/build/Calculator/qmldir</file>
-  </qresource>
-</RCC>
-
